@@ -1,0 +1,75 @@
+h1 {
+    color: crimson;
+    text-align: center;
+    font-size: 55px;
+}
+body{
+    background-color: rgb(75, 200, 225);
+}
+p {
+    font-size: 30px;
+    text-indent: 4em;
+}
+.conteiner {
+    text-align: center;
+}
+nav {
+    background-color: rgb(97, 54, 184);
+    
+}
+nav ul li a {
+    font-size: 30px;  
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+li {
+    float: left;
+}
+li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+li a:hover {
+    background-color: red;
+}
+ {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: 
+    padding: 1rem;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: ;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+nav ul li a:hover {
+    color: ;
+    background-color: ;
+    border-radius: 5px;
+}
